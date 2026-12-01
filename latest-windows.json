@@ -1,17 +1,20 @@
 {
-  "version": "1.14.0",
-  "published": "2026-11-09",
+  "version": "1.14.1",
+  "published": "2026-12-01",
   "notes": [
-    "Al buscar actualizaciones, JetDown busca a la vez la versión nueva de la app y la de la extensión, y un solo Actualizar instala las dos.",
-    "Desde la extensión del navegador también se puede actualizar la app: JetDown se descarga, se cierra y se vuelve a abrir solo.",
-    "La extensión viene dentro de JetDown: al abrirlo por primera vez pregunta si quieres instalarla y te guía paso a paso (también en Ajustes → Motor → Instalar extensión)."
+    "Tus archivos, más protegidos: un vídeo M4V nuevo nunca sustituye a otro que ya tenías, y una entrada dañada en la lista ya no impide abrir JetDown.",
+    "Actualizaciones más seguras: en Windows no se instala nada si la copia de la versión anterior no queda completa, y en Mac se corrige el cambio de versión cuando pide la contraseña de administrador.",
+    "El motor yt-dlp se comprueba con su huella SHA-256 oficial antes de ejecutarlo, y Electron se actualiza a la 44.11.5.",
+    "El asistente de la extensión no cambia nada si cancelas, conserva la copia anterior si algo falla y avisa si no puede abrir el navegador.",
+    "Ajustes se maneja mejor con el teclado y los lectores de pantalla, la ventana se adapta a pantallas pequeñas y se respeta «Reducir movimiento».",
+    "Las descargas quitadas no reaparecen, los ajustes antiguos se actualizan bien y los datos temporales se borran al salir."
   ],
   "packages": {
     "windows": {
-      "file": "JetDown-1.14.0-Setup.exe",
-      "size": 152752773,
-      "sha256": "6dc33c7641edf4095a91f51c84bcc91adb6b4286db5f734489da2b478aaf7978",
-      "signature": "RVVR0POVSTR7eziXalp0uSh6sNZLk75LV9eCtyb1eQe/wlO6CggZqwv7i0CSN8n2qvZLL/0A2EVf5MVx6VkVDw=="
+      "file": "JetDown-1.14.1-Setup.exe",
+      "size": 164472503,
+      "sha256": "d2f1ee3920d1c502382493cb409128eaa4bf2b77dc93f7afc2883d131aa085bf",
+      "signature": "24pjrrOadV1x1qXXCgV4kxvOTXtvnpu99ejHdF/M0/ksgU1nIQB5dCeOrmD32Vfr0xhmyS0rUHVZ9fPoY2XyDg=="
     }
   }
 }
