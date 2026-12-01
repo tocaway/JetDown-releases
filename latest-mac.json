@@ -1,17 +1,20 @@
 {
-  "version": "1.14.0",
-  "published": "2026-11-09",
+  "version": "1.14.1",
+  "published": "2026-12-01",
   "notes": [
-    "Al buscar actualizaciones, JetDown busca a la vez la versión nueva de la app y la de la extensión, y un solo Actualizar instala las dos.",
-    "Desde la extensión del navegador también se puede actualizar la app: JetDown se descarga, se cierra y se vuelve a abrir solo.",
-    "La extensión viene dentro de JetDown: al abrirlo por primera vez pregunta si quieres instalarla y te guía paso a paso (también en Ajustes → Motor → Instalar extensión)."
+    "Tus archivos, más protegidos: un vídeo M4V nuevo nunca sustituye a otro que ya tenías, y una entrada dañada en la lista ya no impide abrir JetDown.",
+    "Actualizaciones más seguras: en Windows no se instala nada si la copia de la versión anterior no queda completa, y en Mac se corrige el cambio de versión cuando pide la contraseña de administrador.",
+    "El motor yt-dlp se comprueba con su huella SHA-256 oficial antes de ejecutarlo, y Electron se actualiza a la 44.11.5.",
+    "El asistente de la extensión no cambia nada si cancelas, conserva la copia anterior si algo falla y avisa si no puede abrir el navegador.",
+    "Ajustes se maneja mejor con el teclado y los lectores de pantalla, la ventana se adapta a pantallas pequeñas y se respeta «Reducir movimiento».",
+    "Las descargas quitadas no reaparecen, los ajustes antiguos se actualizan bien y los datos temporales se borran al salir."
   ],
   "packages": {
     "mac": {
-      "file": "JetDown-1.14.0-arm64.zip",
-      "size": 189228194,
-      "sha256": "abe70b0fa87802fe3afef54c354a8728a8b0fc4fdc3c31637dc84007db39bd47",
-      "signature": "JKYw8E9F4DNxc0PiqMM6JpepYq2dUUsmyUzzCzLFTzkwrz6WD5+spS5Wv5BFv/dSHtUrL1TowsfMSKb/1J5hCw=="
+      "file": "JetDown-1.14.1-arm64.zip",
+      "size": 192226755,
+      "sha256": "ee898c013effa95d48f61e72243ca58957340214d727d1d04748966dcd111642",
+      "signature": "P00WA3fFsaIE8Pn1yCAVx+ZHdH0IOgfYNnjMjTQ5kXYBQaDEENdSKH+kvSsn8tuDxQrAiAqaDdunx/iFXTbZBw=="
     }
   }
 }
