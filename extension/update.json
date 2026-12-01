@@ -2,16 +2,15 @@
   "payload": {
     "product": "JetDownExtension",
     "protocolVersion": 1,
-    "version": "1.0.6",
-    "date": "2026-11-08",
+    "version": "1.0.7",
+    "date": "2026-12-01",
     "minAppVersion": "1.11.1",
     "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAufRBClzvv4zc5xPUFQVwd70Bkdwrga2bdAtdyP3EpULdysuSmFvIQ/+XBlGik+7gH9BfTFu36B3UQiPt7eLUSFxYoKn1g2z7pdzGEL8Y34gnNeLyNzWX8onKn8N7u4TQJK+O+bQQBFzAqyrQobDdHgq1/zLAtysV/4LKz45/LWGNdUHQSqWqf6aPcKMulYKeK6eI8qbZBNi6UsWFp2QqRjgIajwsUar3Y7DDWs3RjtwsvK94hS9+SrsiHTD/BhMmsLeNiZlhL2h96mmYNvr50dwDSVEFMJKL2VtVJzN4BrH6/tkHexs0fmP/kV7u7q64JB72ISKeAFzrDBTADzxntQIDAQAB",
-    "archive": "JetDownExtension-1.0.6.zip",
-    "archiveHash": "c2e59028f4d7664360c43509920e21b88ba1a04346cd5b2d8e2f646505085092",
+    "archive": "JetDownExtension-1.0.7.zip",
+    "archiveHash": "8f0c4212b8f2e037188f8877273fd5994f03093e57460709fc2ebeafae8b011b",
     "changes": [
-      "La extensión busca también la versión nueva de la app JetDown: el icono muestra cuántas actualizaciones hay (1 o 2).",
-      "Un solo botón Actualizar instala todo lo pendiente: la extensión y la app (JetDown se descarga, se cierra y se vuelve a abrir solo).",
-      "Si JetDown actualiza la extensión desde la app, la extensión se recarga sola."
+      "El texto naranja se lee mejor en el tema claro.",
+      "La búsqueda de actualizaciones corta la lectura si la respuesta es demasiado grande."
     ],
     "files": [
       {
@@ -32,7 +31,7 @@
       {
         "path": "manifest.json",
         "size": 1033,
-        "sha256": "a2686da3b3dead3979507cb3e1743a666090fc4b7735909ed28069ab05ebde55"
+        "sha256": "e5fdcb1ba8d7116fc5ea0e4d131d81f0e9077641174e0e13eab687525e2a9624"
       },
       {
         "path": "manual.html",
@@ -71,20 +70,20 @@
       },
       {
         "path": "style.css",
-        "size": 5591,
-        "sha256": "62e312e3893f9999b3d46c462c1e44fa1e1ed0ea44976c9fed99dd1a93a3f5b9"
+        "size": 5698,
+        "sha256": "67a0ac9fca5c50e1d3e9c6dcf19142c9268abf386fbfb2b6cd72b33734b4919c"
       },
       {
         "path": "updates.js",
-        "size": 2513,
-        "sha256": "f1f57f7b37b406cbea3fd9fb11aed32f6dcbabc1d6edab83a8d8eae483f24797"
+        "size": 3284,
+        "sha256": "c53e1a6019eaee07af40d6dd51b27d2dece62d66fb36d60b09feeb85101353b2"
       },
       {
         "path": "version.json",
-        "size": 2921,
-        "sha256": "476e5ec750460097b19d6d0bb5cf918ef03ac0b1d582fec633c473eef7ec561f"
+        "size": 3170,
+        "sha256": "96259f3af91488479169c483d3bd194aa3f3079bccb6515cb1a4b8c4aef6d655"
       }
     ]
   },
-  "signature": "5m2N/CalNAmRdQxBKdRpPbfu/099tc509QNd445Gi3wQnKivuxlG1IalCstzaDS1K/82FOxfEkKVPy5LYhq1BQ=="
+  "signature": "5PFrGeJnvtt4BJreTfCF1An8VBsZNQNJxsU/3G5WCGjKLXHIBQcroLPI3PYazHD4vsn2nrZ3Ivp/DObjHKzXCg=="
 }
