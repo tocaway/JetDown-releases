@@ -31,8 +31,8 @@ Solo se hace una vez; después se actualiza sola junto con la app. Chrome y Edge
 
 ## Actualizaciones
 
-- **Juntas:** la app y la extensión se actualizan a la vez. Busques donde busques (en la app o en la extensión), un solo **Actualizar** instala todo lo pendiente.
+- **Búsqueda conjunta.** JetDown comprueba la app y la extensión por separado. Si falla una consulta, puedes instalar la actualización que se haya comprobado. Si la extensión requiere una versión más reciente de JetDown, actualiza primero la app.
 - **App:** al abrirse avisa si hay versión nueva y muestra los cambios. Pulsa **Actualizar**: descarga la versión, comprueba su firma, se cierra y se vuelve a abrir actualizada (en Windows el instalador nuevo se ejecuta solo, sin preguntas). También en el menú **JetDown → Buscar actualizaciones…** (Mac) y en **Ajustes → Actualizaciones**, donde puedes desactivar el aviso al abrir y **volver a la versión anterior**.
 - **Extensión:** cuando hay versión nueva (de ella o de la app), su icono muestra cuántas hay y el botón **Actualizar** del panel lo indica. Al pulsarlo, JetDown descarga la versión, comprueba su firma y sustituye la carpeta guardando una copia de la anterior; la extensión se recarga sola.
 
-Nunca se instala nada sin que lo pulses.
+Las actualizaciones de la app y la extensión requieren tu confirmación. El motor de descargas tiene su propia opción de actualización automática en **Ajustes → Motor**.
