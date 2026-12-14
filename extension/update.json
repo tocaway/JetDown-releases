@@ -2,15 +2,17 @@
   "payload": {
     "product": "JetDownExtension",
     "protocolVersion": 1,
-    "version": "1.0.7",
-    "date": "2026-12-01",
+    "version": "1.0.8",
+    "date": "2026-12-14",
     "minAppVersion": "1.11.1",
     "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAufRBClzvv4zc5xPUFQVwd70Bkdwrga2bdAtdyP3EpULdysuSmFvIQ/+XBlGik+7gH9BfTFu36B3UQiPt7eLUSFxYoKn1g2z7pdzGEL8Y34gnNeLyNzWX8onKn8N7u4TQJK+O+bQQBFzAqyrQobDdHgq1/zLAtysV/4LKz45/LWGNdUHQSqWqf6aPcKMulYKeK6eI8qbZBNi6UsWFp2QqRjgIajwsUar3Y7DDWs3RjtwsvK94hS9+SrsiHTD/BhMmsLeNiZlhL2h96mmYNvr50dwDSVEFMJKL2VtVJzN4BrH6/tkHexs0fmP/kV7u7q64JB72ISKeAFzrDBTADzxntQIDAQAB",
-    "archive": "JetDownExtension-1.0.7.zip",
-    "archiveHash": "8f0c4212b8f2e037188f8877273fd5994f03093e57460709fc2ebeafae8b011b",
+    "archive": "JetDownExtension-1.0.8.zip",
+    "archiveHash": "fac1af89a9f9c6f11739afc853209fac496e04446ed24de73db63c03a22017c7",
     "changes": [
-      "El texto naranja se lee mejor en el tema claro.",
-      "La búsqueda de actualizaciones corta la lectura si la respuesta es demasiado grande."
+      "El panel permite reintentar la conexión con JetDown y bloquea los ajustes que aún no están disponibles.",
+      "Se pueden reintentar los envíos fallidos sin duplicar descargas aceptadas. El último envío se conserva solo en la sesión y caduca a los dos minutos.",
+      "Si falla una búsqueda de actualizaciones, se muestra el resultado de la otra. Se ha revisado el seguimiento de la instalación del motor.",
+      "El manual explica la instalación desde JetDown y cómo recuperar una actualización. Recomendamos actualizar también la app a 1.15.0 para proteger los archivos con nombres coincidentes."
     ],
     "files": [
       {
@@ -20,23 +22,23 @@
       },
       {
         "path": "background.js",
-        "size": 5067,
-        "sha256": "6b33a16d2a87ca609f5f76f21a9526f1ebcfbce5989e79042af35cec46f832b5"
+        "size": 5919,
+        "sha256": "3dffc122ff4440bd25d5a989ae02e0a624ab9eea0e28ee76c5ec1627861ba608"
       },
       {
         "path": "common.js",
-        "size": 7738,
-        "sha256": "b7a44015d90dff05ff9edbb51b42d5e3f1e908d75458662c4e9270ac17d89782"
+        "size": 8200,
+        "sha256": "74ef0b4e4e9ef623bf12dc004fe6fb308b20353523186ae67dd59718f16c275e"
       },
       {
         "path": "manifest.json",
         "size": 1033,
-        "sha256": "e5fdcb1ba8d7116fc5ea0e4d131d81f0e9077641174e0e13eab687525e2a9624"
+        "sha256": "74b57db9e361468ef1dab2740173c76552af624bc660316a85940b3856329175"
       },
       {
         "path": "manual.html",
-        "size": 5050,
-        "sha256": "1b243f2096f721c049718f7c419a5572d9ab5e740cb80a91a0917c2e5927a61d"
+        "size": 5588,
+        "sha256": "c600c1fbc600610e9344f5185e52d8ae34add713b15bba934dcfed6e997c2b13"
       },
       {
         "path": "manual.js",
@@ -45,8 +47,8 @@
       },
       {
         "path": "model.js",
-        "size": 1665,
-        "sha256": "eaf355a67561a4b3d20e00283fbbeca8e27a1b4373b0e7682dfc39a6a60ee3d9"
+        "size": 1832,
+        "sha256": "6e80a7c89323cf18c600954eec0d1aea7f62860de5937186bac47194e307123d"
       },
       {
         "path": "options.html",
@@ -55,18 +57,18 @@
       },
       {
         "path": "options.js",
-        "size": 7983,
-        "sha256": "f77e634958eeda4a2e3e1526a84f8222c67e152cb5a38a0b2934df80397ed0f7"
+        "size": 8212,
+        "sha256": "f3981f7b0496223cdbf83c545c4c4641c5c544e3c3911a9df03f67c116a524ba"
       },
       {
         "path": "popup.html",
-        "size": 1651,
-        "sha256": "2b89ccbbee7f8f8f50792cbe2aebdce6e0397a7fba3b3d48bd40da5ca1f51723"
+        "size": 1751,
+        "sha256": "87eef3c234510f677e5f881f4716a264fc57baee5993731f5351233f540a85b3"
       },
       {
         "path": "popup.js",
-        "size": 4136,
-        "sha256": "538a511b87e45045589ed8a5e10122019c4ee40250fb5e1a303ce3dc85fd9956"
+        "size": 4897,
+        "sha256": "2414400877d8209c8dec9e1f3cfa2fdf4619c3e7aee41cefb95b4e2bbac73609"
       },
       {
         "path": "style.css",
@@ -75,15 +77,15 @@
       },
       {
         "path": "updates.js",
-        "size": 3284,
-        "sha256": "c53e1a6019eaee07af40d6dd51b27d2dece62d66fb36d60b09feeb85101353b2"
+        "size": 3320,
+        "sha256": "0d60209f4a5256c19116ff3d9f4f3e17b7aabfd5d00067d32d12d354002d5c08"
       },
       {
         "path": "version.json",
-        "size": 3170,
-        "sha256": "96259f3af91488479169c483d3bd194aa3f3079bccb6515cb1a4b8c4aef6d655"
+        "size": 3894,
+        "sha256": "c331eab949ccc103249bd51792b68b6a5ee3fc7fe8353d412de6566caa466dea"
       }
     ]
   },
-  "signature": "5PFrGeJnvtt4BJreTfCF1An8VBsZNQNJxsU/3G5WCGjKLXHIBQcroLPI3PYazHD4vsn2nrZ3Ivp/DObjHKzXCg=="
+  "signature": "ZgfRszWenOeZCieVuobvXdI+tDBeAYvuU4b/DhCn2OBFoIlSCTs3TqaHWQdLallm1TrhBGuGHPio2cZZ/h3oDw=="
 }
