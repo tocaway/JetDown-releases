@@ -1,20 +1,20 @@
 {
-  "version": "1.14.1",
-  "published": "2026-12-01",
+  "version": "1.15.0",
+  "published": "2026-12-14",
   "notes": [
-    "Tus archivos, más protegidos: un vídeo M4V nuevo nunca sustituye a otro que ya tenías, y una entrada dañada en la lista ya no impide abrir JetDown.",
-    "Actualizaciones más seguras: en Windows no se instala nada si la copia de la versión anterior no queda completa, y en Mac se corrige el cambio de versión cuando pide la contraseña de administrador.",
-    "El motor yt-dlp se comprueba con su huella SHA-256 oficial antes de ejecutarlo, y Electron se actualiza a la 44.11.5.",
-    "El asistente de la extensión no cambia nada si cancelas, conserva la copia anterior si algo falla y avisa si no puede abrir el navegador.",
-    "Ajustes se maneja mejor con el teclado y los lectores de pantalla, la ventana se adapta a pantallas pequeñas y se respeta «Reducir movimiento».",
-    "Las descargas quitadas no reaparecen, los ajustes antiguos se actualizan bien y los datos temporales se borran al salir."
+    "Cada descarga se prepara por separado. Si ya existe un archivo con el mismo nombre, JetDown conserva el anterior y numera el nuevo.",
+    "MP4 compatible comprueba H.264 y AAC y convierte las pistas cuando hace falta. Se respeta el límite de altura y la opción AAC genera un archivo .aac.",
+    "Pega varios enlaces sin que se junten. Se conservan los que superen el lote de 100 y se evitan envíos dobles.",
+    "Cada tarea conserva su carpeta. Si la cola no se puede guardar, JetDown avisa y permite reintentarlo.",
+    "La cola y los controles se adaptan mejor a ventanas pequeñas. Se han revisado el teclado, los ajustes compartidos y los manuales.",
+    "La app y la extensión comprueban sus actualizaciones por separado. Se ha mejorado la recuperación de la extensión y la limpieza de los análisis temporales."
   ],
   "packages": {
     "windows": {
-      "file": "JetDown-1.14.1-Setup.exe",
-      "size": 164472503,
-      "sha256": "d2f1ee3920d1c502382493cb409128eaa4bf2b77dc93f7afc2883d131aa085bf",
-      "signature": "24pjrrOadV1x1qXXCgV4kxvOTXtvnpu99ejHdF/M0/ksgU1nIQB5dCeOrmD32Vfr0xhmyS0rUHVZ9fPoY2XyDg=="
+      "file": "JetDown-1.15.0-Setup.exe",
+      "size": 164519815,
+      "sha256": "b0a1c01699f7cbcf46ecf9aac3f1dcdaca008a9843a841fe167104f46f8abc6f",
+      "signature": "pbBS35bSfjg1OLTvIxDnyQJ4FQOgvukbhZsVfHSP993e737GzpmQwdBcnP8Im0Vw7ch1usQsld0HAswrW4K1Dw=="
     }
   }
 }
